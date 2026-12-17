@@ -59,4 +59,4 @@ Data sintetis untuk keperluan portofolio, bukan data bank sungguhan.
 
 ## Cara membuka
 
-Unduh file `digital-bank-risk-dashboard.pbix` lalu buka dengan Power BI Desktop. Data sudah tersimpan di dalam file. Untuk me-refresh dari CSV sumber, isi parameter `FolderData` (Home → Transform data → Edit parameters) dengan folder CSV, diakhiri tanda `\`. Versi PDF: `digital-bank-risk-dashboard.pdf`.
+Unduh file `digital-bank-risk-dashboard.pbix` lalu buka dengan Power BI Desktop. Versi PDF: `digital-bank-risk-dashboard.pdf`.
