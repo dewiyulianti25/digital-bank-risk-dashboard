@@ -18,20 +18,39 @@ Dashboard Power BI untuk memantau bank digital: nasabah, rekening, transaksi, pi
 
 Angka tahun 2024 dibanding 2023, kecuali disebut lain.
 
-- Nasabah naik dari 636 ke 965 (+51,73%) dan rekening dibuka naik 137,82%, tetapi nilai transaksi turun 3,96% menjadi Rp 25,40 miliar.
-- Pencairan pinjaman turun 59,45% (Rp 2,61 miliar dari Rp 6,44 miliar).
-- Pinjaman bermasalah sekitar 12%, dua kali lipat batas patokan 5%, dan paling tinggi di kredit barang (21%).
-- Jawa Barat, DI Yogyakarta, dan DKI Jakarta menyumbang sekitar 70% nilai pinjaman bermasalah.
-- Sekitar 30% nasabah belum verified KYC, dan mereka melakukan sekitar 25% transaksi (naik 2,5 poin dari tahun lalu).
-- Pemakaian kartu kredit 47% dari limit, di atas batas patokan 30%.
-- Transfer membentuk 83% nilai transaksi sukses. Transaksi gagal 2,1% (batas patokan 1%), dan 25,2% transaksi terjadi dini hari.
+### 1. Pertumbuhan Nasabah, Rekening, Transaksi, dan Pinjaman
+
+- Jumlah nasabah meningkat dari 636 menjadi 965 (+51,73%), sedangkan jumlah rekening yang dibuka naik 137,82%.
+- Pertumbuhan nasabah dan rekening belum diikuti peningkatan aktivitas transaksi. Nilai transaksi justru turun 3,96% menjadi Rp 25,40 miliar.
+- Pencairan pinjaman turun 59,45%, dari Rp 6,44 miliar menjadi Rp 2,61 miliar.
+
+**Jawaban pertanyaan bisnis:** Basis nasabah dan pembukaan rekening tumbuh, tetapi nilai transaksi dan pencairan pinjaman menurun. Hal ini menunjukkan perlunya mendorong aktivasi nasabah agar pertumbuhan jumlah nasabah turut meningkatkan aktivitas dan nilai transaksi.
+
+### 2. Konsentrasi Risiko Kredit dan Kepatuhan KYC
+
+- Pinjaman bermasalah berada di sekitar 12%, lebih dari dua kali batas patokan 5%. Tingkat tertinggi terdapat pada kredit barang (21%).
+- Jawa Barat, DI Yogyakarta, dan DKI Jakarta menyumbang sekitar 70% dari nilai pinjaman bermasalah.
+- Sekitar 30% nasabah belum menyelesaikan verifikasi KYC. Kelompok ini melakukan sekitar 25% transaksi, naik 2,5 poin dibanding tahun sebelumnya.
+- Pemakaian kartu kredit mencapai 47% dari limit, melampaui batas patokan 30%.
+
+**Jawaban pertanyaan bisnis:** Risiko kredit terkonsentrasi pada produk kredit barang dan tiga provinsi tersebut. Dari sisi kepatuhan, masih terdapat proporsi nasabah yang belum terverifikasi KYC, sementara pemakaian kartu kredit juga berada di atas batas patokan yang digunakan dalam analisis.
+
+### 3. Pola Transaksi dan Prioritas Tindakan
+
+- Transfer mendominasi nilai transaksi sukses dengan kontribusi sebesar 83%.
+- Tingkat transaksi gagal mencapai 2,1%, lebih tinggi dari batas patokan 1%.
+- Sebanyak 25,2% transaksi terjadi pada dini hari.
+- Terdapat 146 transaksi besar (≥ Rp 30 juta) pada dini hari; seluruhnya merupakan transfer masuk.
+
+**Jawaban pertanyaan bisnis:** Aktivitas transaksi didominasi transfer, tetapi tingkat transaksi gagal dan aktivitas transaksi besar pada dini hari perlu mendapat perhatian. Temuan ini dapat menjadi dasar peninjauan lebih lanjut terhadap pola transaksi dan keandalan kanal transaksi.
 
 ## Rekomendasi
 
-- Selesaikan verifikasi KYC nasabah pending dan unverified, dan tinjau transaksi nasabah yang KYC-nya ditolak.
-- Perketat penyaluran kredit barang dan tindak lanjuti 10 pinjaman bermasalah terbesar (sekitar 67% nilai pinjaman bermasalah).
-- Tinjau transaksi besar di dini hari (146 transaksi ≥ Rp 30 juta, seluruhnya transfer masuk) dan turunkan transaksi gagal ke batas 1%, mulai dari mobile app.
-- Dorong aktivasi nasabah baru supaya pertumbuhan nasabah ikut menaikkan nilai transaksi.
+- **Kepatuhan KYC:** Selesaikan verifikasi nasabah dengan status pending dan unverified, serta tinjau transaksi nasabah yang KYC-nya ditolak.
+- **Risiko kredit:** Perketat evaluasi penyaluran kredit barang dan tindak lanjuti 10 pinjaman bermasalah terbesar yang mencakup sekitar 67% nilai pinjaman bermasalah.
+- **Pemantauan transaksi:** Tinjau transaksi besar pada dini hari, khususnya 146 transaksi ≥ Rp 30 juta yang seluruhnya berupa transfer masuk.
+- **Keandalan transaksi:** Identifikasi penyebab transaksi gagal dan upayakan penurunan tingkat kegagalan hingga batas patokan 1%, dimulai dari kanal mobile app.
+- **Aktivasi nasabah:** Dorong penggunaan rekening oleh nasabah baru agar pertumbuhan nasabah dapat diikuti peningkatan aktivitas transaksi.
 
 ## Model data
 
